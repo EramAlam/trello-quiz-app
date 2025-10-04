@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Mini Trello — Vanilla JS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="brand">
+    <div class="logo">TB</div>
+    <div>
+      <div class="title">Mini Trello — Vanilla</div>
+      <div style="font-size:13px;color:var(--muted)">Responsive | Drag & Drop | localStorage</div>
+    </div>
+  </div>
+  <div class="controls">
+    <button id="newColumnBtn" class="btn">+ Column</button>
+    <button id="themeToggle" class="btn">🌗 Theme</button>
+  </div>
+</header>
+
+<main>
+  <div id="board" class="board-wrap"></div>
+</main>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+  <div class="modal-card">
+    <h3 id="modalTitle">Edit Card</h3>
+    <input id="cardTitleInput" class="input" placeholder="Card title"/>
+    <textarea id="cardDescInput" class="input" rows="4" placeholder="Description (optional)"></textarea>
+    <div id="labelPicker" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:12px">
+      <button id="deleteCardBtn" class="btn" style="background:transparent;color:#ef4444">Delete</button>
+      <button id="cancelModal" class="btn">Cancel</button>
+      <button id="saveModal" class="btn" style="background:var(--accent);color:white;border:none">Save</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
